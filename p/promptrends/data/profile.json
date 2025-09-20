@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "name": "Alex Johnson",
+    "role": "AI Prompt Engineer & Content Creator",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=200&q=80",
+    "stats": [
+      {"label": "Prompts Created", "value": 127},
+      {"label": "Likes Received", "value": "2.4K"},
+      {"label": "AI Tools Reviewed", "value": 89}
+    ],
+    "recentActivity": [
+      {"action": "Posted new prompt", "detail": "\"Cyberpunk Cityscape\" - 2 hours ago"},
+      {"action": "Liked a prompt", "detail": "\"Fantasy Character Portrait\" - 5 hours ago"},
+      {"action": "Commented on", "detail": "\"AI Video Generation Trends\" - Yesterday"}
+    ]
+  }
+}

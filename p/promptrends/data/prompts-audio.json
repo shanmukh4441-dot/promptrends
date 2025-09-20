@@ -1,0 +1,18 @@
+{
+  "prompts": [
+    {
+  "title": "Ambient Soundscape",
+  "description": "Generate an ambient soundscape for a meditation app.",
+  "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80",
+  "prompt": "Create a 10-minute ambient soundscape with gentle rain, soft piano, and distant thunder for relaxation.",
+  "hashtags": ["#Audio", "#Meditation", "#Soundscape"]
+    },
+    {
+  "title": "Podcast Intro Music",
+  "description": "Compose a catchy intro music for a tech podcast.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+  "prompt": "Generate a 30-second upbeat intro music for a podcast about emerging technologies.",
+  "hashtags": ["#Podcast", "#Music", "#Tech"]
+    }
+  ]
+}

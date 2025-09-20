@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promptrends - AI Prompts & Trends</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#" class="nav-link" data-page="home" style="color:inherit;text-decoration:none;display:flex;align-items:center;">
+                        <i class="fas fa-brain"></i>
+                        <span>Promptrends</span>
+                    </a>
+                </div>
+                <div class="mobile-header-icons">
+                    <button id="nav-toggle" aria-label="Open navigation" style="display:none;background:none;border:none;font-size:2rem;color:white;cursor:pointer;margin-right:10px;">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <button id="nav-close" aria-label="Close navigation" style="display:none;background:none;border:none;font-size:2rem;color:white;cursor:pointer;margin-left:10px;">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <button id="mobile-search-toggle" aria-label="Show search" style="display:none;background:none;border:none;font-size:2rem;color:white;cursor:pointer;margin-left:10px;">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="search-bar" id="global-search-bar" style="position:relative;">
+                    <input type="text" id="global-search-input" placeholder="Search prompts, trends, AI tools...">
+                    <button id="global-search-clear" style="display:none;position:absolute;right:45px;top:50%;transform:translateY(-50%);background:transparent;border:none;color:#888;font-size:18px;cursor:pointer;">&times;</button>
+                    <button id="global-search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <!-- nav-toggle moved to .mobile-header-icons for mobile, removed from here -->
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-page="trending">Trending</a></li>
+                        <li><a href="#" class="nav-link" data-page="prompts">Prompts</a></li>
+                        <li><a href="#" class="nav-link" data-page="ai-tools">AI Tools</a></li>
+                        <li><a href="#" class="nav-link" data-page="profile">Profile</a></li>
+                    </ul>
+                </nav>
+                <!-- user-actions removed as requested -->
+            </div>
+        </div>
+    </header>
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Home Page -->
+            <div id="home" class="page active">
+                <div class="hero">
+                    <h1>Unleash AI Creativity with Perfect Prompts</h1>
+                    <p>Discover trending AI prompts, explore AI tools, and join a community of AI enthusiasts at Promptrends.</p>
+                    <a href="#" class="btn">Get Started</a>
+                </div>
+                <h2 style="position:relative;z-index:10;background:#f5f7ff;">Why Choose Promptrends?</h2>
+                <div class="features" style="margin-bottom:70px;">
+                    <div class="feature-card">
+                        <i class="fas fa-fire"></i>
+                        <h3>Trending Prompts</h3>
+                        <p>Stay updated with the most viral and effective AI prompts across various platforms.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI Tool Directory</h3>
+                        <p>Comprehensive list of AI tools with detailed functionality and use cases.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-image"></i>
+                        <h3>Visual Examples</h3>
+                        <p>See actual outputs from prompts to inspire your own AI creations.</p>
+                    </div>
+                </div>
+                <h2>Recently Trending</h2>
+                <div class="trending-grid">
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>Hyperrealistic AI Art</h3>
+                            <p>Photorealistic images generated from text descriptions are taking over social media.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#AIArt</span>
+                                <span class="hashtag">#Hyperrealistic</span>
+                                <span class="hashtag">#Viral</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1676299280595-de8a28e8d6be?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>AI Video Generation</h3>
+                            <p>Text-to-video AI tools are creating stunning animations from simple prompts.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#AIVideo</span>
+                                <span class="hashtag">#Animation</span>
+                                <span class="hashtag">#Trending</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1677442136018-7bb0d0c10cc5?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>ChatGPT Plugins</h3>
+                            <p>New plugin ecosystem extends ChatGPT's capabilities in revolutionary ways.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#ChatGPT</span>
+                                <span class="hashtag">#Plugins</span>
+                                <span class="hashtag">#AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Trending Page -->
+            <div id="trending" class="page">
+                <h2>Currently Trending in AI</h2>
+                <div class="trending-grid">
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1677442136018-7bb0d0c10cc5?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>Multimodal AI Systems</h3>
+                            <p>AI models that can understand and generate across multiple modalities (text, image, audio) are gaining traction.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#Multimodal</span>
+                                <span class="hashtag">#AI</span>
+                                <span class="hashtag">#GPT4</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1676299280595-de8a28e8d6be?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>AI in Education</h3>
+                            <p>Personalized learning experiences powered by AI are transforming education.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#AIEd</span>
+                                <span class="hashtag">#Education</span>
+                                <span class="hashtag">#PersonalizedLearning</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>Ethical AI Development</h3>
+                            <p>Increased focus on developing AI responsibly with ethical considerations.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#EthicalAI</span>
+                                <span class="hashtag">#ResponsibleAI</span>
+                                <span class="hashtag">#AIRegulation</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <img src="https://images.unsplash.com/photo-1677442135135-416f8aa26a5b?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="AI Trend">
+                        <div class="trend-content">
+                            <h3>AI-Generated Content</h3>
+                            <p>Brands are increasingly using AI to create marketing content and social media posts.</p>
+                            <div class="hashtags">
+                                <span class="hashtag">#AIContent</span>
+                                <span class="hashtag">#Marketing</span>
+                                <span class="hashtag">#SocialMedia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Prompts Page -->
+            <div id="prompts" class="page">
+                <div class="prompts-header">
+                    <h2>AI Prompts Library</h2>
+                    <div class="filter-options">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Images</button>
+                        <button class="filter-btn">Text</button>
+                        <button class="filter-btn">Video</button>
+                        <button class="filter-btn">Audio</button>
+                    </div>
+                </div>
+                <div class="prompts-grid">
+                    <div class="prompt-card">
+                        <img src="https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="Prompt output" class="prompt-img">
+                        <div class="prompt-content">
+                            <h3>Cyberpunk Cityscape</h3>
+                            <p>Generate a futuristic cyberpunk city with neon lights and flying cars.</p>
+                            <div class="prompt-text">
+                                "A cyberpunk metropolis at night, neon lights reflecting on wet streets, flying cars, towering skyscrapers with holographic advertisements, cinematic lighting, 4K resolution"
+                            </div>
+                            <div class="hashtags">
+                                <span class="hashtag">#DALL-E</span>
+                                <span class="hashtag">#Midjourney</span>
+                                <span class="hashtag">#StableDiffusion</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prompt-card">
+                        <img src="https://images.unsplash.com/photo-1676299280595-de8a28e8d6be?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="Prompt output" class="prompt-img">
+                        <div class="prompt-content">
+                            <h3>Fantasy Character Portrait</h3>
+                            <p>Create a detailed fantasy character with unique features.</p>
+                            <div class="prompt-text">
+                                "A powerful elven wizard with intricate tribal tattoos, glowing blue eyes, wearing ornate robes, holding a staff with glowing crystal, fantasy art style, highly detailed, digital painting"
+                            </div>
+                            <div class="hashtags">
+                                <span class="hashtag">#Midjourney</span>
+                                <span class="hashtag">#Artbreeder</span>
+                                <span class="hashtag">#Fantasy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prompt-card">
+                        <img src="https://images.unsplash.com/photo-1677442135135-416f8aa26a5b?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80" alt="Prompt output" class="prompt-img">
+                        <div class="prompt-content">
+                            <h3>Product Description Generator</h3>
+                            <p>Write compelling product descriptions for e-commerce.</p>
+                            <div class="prompt-text">
+                                "Write a product description for a premium wireless headphones highlighting sound quality, battery life, comfort, and noise cancellation features. Target audience: audiophiles and frequent travelers."
+                            </div>
+                            <div class="hashtags">
+                                <span class="hashtag">#ChatGPT</span>
+                                <span class="hashtag">#Copywriting</span>
+                                <span class="hashtag">#E-commerce</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- AI Tools Page -->
+            <div id="ai-tools" class="page">
+                <h2>AI Tools Directory</h2>
+                <div class="ai-tools-grid">
+                    <div class="ai-tool-card">
+                        <div class="ai-tool-header">
+                            <h3>ChatGPT</h3>
+                            <p>OpenAI</p>
+                        </div>
+                        <div class="ai-tool-body">
+                            <p>Advanced language model capable of understanding and generating human like text based on prompts.</p>
+                            <div class="ai-tool-features">
+                                <li><i class="fas fa-check-circle"></i> Text generation</li>
+                                <li><i class="fas fa-check-circle"></i> Conversation</li>
+                                <li><i class="fas fa-check-circle"></i> Code writing</li>
+                            </div>
+                        </div>
+                        <div class="ai-tool-footer">
+                            <span>Free & Paid</span>
+                            <a href="#" class="btn">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ai-tool-card">
+                        <div class="ai-tool-header">
+                            <h3>DALL-E 2</h3>
+                            <p>OpenAI</p>
+                        </div>
+                        <div class="ai-tool-body">
+                            <p>AI system that can create realistic images and art from a description in natural language.</p>
+                            <div class="ai-tool-features">
+                                <li><i class="fas fa-check-circle"></i> Image generation</li>
+                                <li><i class="fas fa-check-circle"></i> Image variation</li>
+                                <li><i class="fas fa-check-circle"></i> Editing</li>
+                            </div>
+                        </div>
+                        <div class="ai-tool-footer">
+                            <span>Paid</span>
+                            <a href="#" class="btn">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ai-tool-card">
+                        <div class="ai-tool-header">
+                            <h3>Stable Diffusion</h3>
+                            <p>Stability AI</p>
+                        </div>
+                        <div class="ai-tool-body">
+                            <p>Open-source image generation model that creates images from text descriptions.</p>
+                            <div class="ai-tool-features">
+                                <li><i class="fas fa-check-circle"></i> Text-to-image</li>
+                                <li><i class="fas fa-check-circle"></i> Image-to-image</li>
+                                <li><i class="fas fa-check-circle"></i> Inpainting</li>
+                            </div>
+                        </div>
+                        <div class="ai-tool-footer">
+                            <span>Open Source</span>
+                            <a href="#" class="btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Profile Page -->
+            <div id="profile" class="page">
+                <div class="profile-header">
+                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=200&q=80" alt="User Avatar" class="profile-avatar">
+                    <h2>Alex Johnson</h2>
+                    <p>AI Prompt Engineer & Content Creator</p>
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">127</div>
+                            <div class="stat-label">Prompts Created</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">2.4K</div>
+                            <div class="stat-label">Likes Received</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">89</div>
+                            <div class="stat-label">AI Tools Reviewed</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-content">
+                    <div class="profile-sidebar">
+                        <ul class="profile-menu">
+                            <li><a href="#" class="active"><i class="fas fa-user"></i> Profile Overview</a></li>
+                            <li><a href="#"><i class="fas fa-file-alt"></i> My Prompts</a></li>
+                            <li><a href="#"><i class="fas fa-heart"></i> Liked Content</a></li>
+                            <li><a href="#"><i class="fas fa-history"></i> Recent Activity</a></li>
+                            <li><a href="#"><i class="fas fa-cog"></i> Account Settings</a></li>
+                        </ul>
+                    </div>
+                    <div class="profile-main">
+                        <h3>Recent Activity</h3>
+                        <p>Here's what you've been doing recently on Promptrends:</p>
+                        <div class="activity-item">
+                            <h4>Posted new prompt</h4>
+                            <p>"Cyberpunk Cityscape" - 2 hours ago</p>
+                        </div>
+                        <div class="activity-item">
+                            <h4>Liked a prompt</h4>
+                            <p>"Fantasy Character Portrait" - 5 hours ago</p>
+                        </div>
+                        <div class="activity-item">
+                            <h4>Commented on</h4>
+                            <p>"AI Video Generation Trends" - Yesterday</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3><a href="#" class="nav-link" data-page="home" style="color:inherit;text-decoration:none;">Promptrends</a></h3>
+                    <p>Your go-to platform for AI prompts, trends, and tools. Unleash your creativity with the power of AI.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#trending" class="footer-link">Trending</a></li>
+                        <li><a href="#prompts" class="footer-link">Prompts</a></li>
+                        <li><a href="#ai-tools" class="footer-link">AI Tools</a></li>
+                        <li><a href="#profile" class="footer-link">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Prompt Engineering Guide</a></li>
+                        <li><a href="#">AI Trends Report</a></li>
+                        <li><a href="#">Tool Comparisons</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get weekly AI prompts and trend updates.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" style="padding: 10px; width: 100%; margin-bottom: 10px; border-radius: 5px; border: none;">
+                        <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Promptrends. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    </main>
+
+    <!-- Image Modal Popup -->
+    <div id="image-modal" class="modal" style="display:none;">
+        <span class="close-modal" id="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img" src="" alt="Prompt Image">
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "aiTools": [
+    {
+      "name": "ChatGPT",
+      "provider": "OpenAI",
+      "description": "Advanced language model capable of understanding and generating human like text based on prompts.",
+      "features": ["Text generation", "Conversation", "Code writing"],
+  "type": "Free & Paid",
+  "url": "https://chat.openai.com/",
+  "image": "assets/ai-logos/chatgpt.png"
+    },
+    {
+      "name": "DALL-E 2",
+      "provider": "OpenAI",
+      "description": "AI system that can create realistic images and art from a description in natural language.",
+      "features": ["Image generation", "Image variation", "Editing"],
+  "type": "Paid",
+  "url": "https://openai.com/product/dall-e-2",
+  "image": "assets/ai-logos/dalle2.png"
+    },
+    {
+      "name": "Stable Diffusion",
+      "provider": "Stability AI",
+      "description": "Open-source image generation model that creates images from text descriptions.",
+      "features": ["Text-to-image", "Image-to-image", "Inpainting"],
+  "type": "Open Source",
+  "url": "https://stability.ai/stable-diffusion",
+  "image": "assets/ai-logos/stablediffusion.png"
+    }
+  ]
+}

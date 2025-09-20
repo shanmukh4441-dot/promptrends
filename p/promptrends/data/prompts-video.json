@@ -1,0 +1,18 @@
+{
+  "prompts": [
+    {
+  "title": "AI-Generated Short Film",
+  "description": "Create a short film script for an AI-generated animation.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80",
+  "prompt": "Write a script for a 2-minute animated short film about a robot discovering friendship in a futuristic city.",
+  "hashtags": ["#AIVideo", "#Script", "#Animation"]
+    },
+    {
+  "title": "Explainer Video Prompt",
+  "description": "Generate a prompt for an AI to create an explainer video about quantum computing.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+  "prompt": "Create a video script that explains the basics of quantum computing to high school students.",
+  "hashtags": ["#Explainer", "#QuantumComputing", "#Education"]
+    }
+  ]
+}

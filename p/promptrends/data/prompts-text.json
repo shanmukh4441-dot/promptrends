@@ -1,0 +1,18 @@
+{
+  "prompts": [
+    {
+  "title": "Startup Pitch Generator",
+  "description": "Generate a compelling startup pitch for investors.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+  "prompt": "Write a 2-minute pitch for a startup that uses AI to optimize urban farming, focusing on sustainability and scalability.",
+  "hashtags": ["#ChatGPT", "#Pitch", "#Startup"]
+    },
+    {
+  "title": "Poetry Creator",
+  "description": "Compose a poem about the future of technology.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+  "prompt": "Write a poem about how technology will shape human creativity in the next decade.",
+  "hashtags": ["#Poetry", "#AI", "#Creativity"]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "trending": [
+    {
+      "title": "Hyperrealistic AI Art",
+      "description": "Photorealistic images generated from text descriptions are taking over social media.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "hashtags": ["#AIArt", "#Hyperrealistic", "#Viral"]
+    },
+    {
+      "title": "AI Video Generation",
+      "description": "Text-to-video AI tools are creating stunning animations from simple prompts.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "hashtags": ["#AIVideo", "#Animation", "#Trending"]
+    },
+    {
+      "title": "ChatGPT Plugins",
+      "description": "New plugin ecosystem extends ChatGPT's capabilities in revolutionary ways.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "hashtags": ["#ChatGPT", "#Plugins", "#AI"]
+    }
+  ],
+  "prompts": [
+    {
+      "title": "Cyberpunk Cityscape",
+      "description": "Generate a futuristic cyberpunk city with neon lights and flying cars.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "prompt": "A cyberpunk metropolis at night, neon lights reflecting on wet streets, flying cars, towering skyscrapers with holographic advertisements, cinematic lighting, 4K resolution",
+      "hashtags": ["#DALL-E", "#Midjourney", "#StableDiffusion"]
+    },
+    {
+      "title": "Fantasy Character Portrait",
+      "description": "Create a detailed fantasy character with unique features.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "prompt": "A powerful elven wizard with intricate tribal tattoos, glowing blue eyes, wearing ornate robes, holding a staff with glowing crystal, fantasy art style, highly detailed, digital painting",
+      "hashtags": ["#Midjourney", "#Artbreeder", "#Fantasy"]
+    },
+    {
+      "title": "Product Description Generator",
+      "description": "Write compelling product descriptions for e-commerce.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "prompt": "Write a product description for a premium wireless headphones highlighting sound quality, battery life, comfort, and noise cancellation features. Target audience: audiophiles and frequent travelers.",
+      "hashtags": ["#ChatGPT", "#Copywriting", "#E-commerce"]
+    }
+  ],
+  "aiTools": [
+    {
+      "name": "ChatGPT",
+      "provider": "OpenAI",
+      "description": "Advanced language model capable of understanding and generating human like text based on prompts.",
+      "features": ["Text generation", "Conversation", "Code writing"],
+      "type": "Free & Paid"
+    },
+    {
+      "name": "DALL-E 2",
+      "provider": "OpenAI",
+      "description": "AI system that can create realistic images and art from a description in natural language.",
+      "features": ["Image generation", "Image variation", "Editing"],
+      "type": "Paid"
+    },
+    {
+      "name": "Stable Diffusion",
+      "provider": "Stability AI",
+      "description": "Open-source image generation model that creates images from text descriptions.",
+      "features": ["Text-to-image", "Image-to-image", "Inpainting"],
+      "type": "Open Source"
+    }
+  ]
+}

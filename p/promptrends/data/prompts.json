@@ -1,0 +1,25 @@
+{
+  "prompts": [
+    {
+      "title": "Cyberpunk Cityscape",
+      "description": "Generate a futuristic cyberpunk city with neon lights and flying cars.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "prompt": "A cyberpunk metropolis at night, neon lights reflecting on wet streets, flying cars, towering skyscrapers with holographic advertisements, cinematic lighting, 4K resolution",
+      "hashtags": ["#DALL-E", "#Midjourney", "#StableDiffusion"]
+    },
+    {
+      "title": "Fantasy Character Portrait",
+      "description": "Create a detailed fantasy character with unique features.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "prompt": "A powerful elven wizard with intricate tribal tattoos, glowing blue eyes, wearing ornate robes, holding a staff with glowing crystal, fantasy art style, highly detailed, digital painting",
+      "hashtags": ["#Midjourney", "#Artbreeder", "#Fantasy"]
+    },
+    {
+      "title": "Product Description Generator",
+      "description": "Write compelling product descriptions for e-commerce.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "prompt": "Write a product description for a premium wireless headphones highlighting sound quality, battery life, comfort, and noise cancellation features. Target audience: audiophiles and frequent travelers.",
+      "hashtags": ["#ChatGPT", "#Copywriting", "#E-commerce"]
+    }
+  ]
+}

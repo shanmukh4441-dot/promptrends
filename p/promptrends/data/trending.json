@@ -1,0 +1,22 @@
+{
+  "trending": [
+    {
+      "title": "Hyperrealistic AI Art",
+      "description": "Photorealistic images generated from text descriptions are taking over social media.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "hashtags": ["#AIArt", "#Hyperrealistic", "#Viral"]
+    },
+    {
+      "title": "AI Video Generation",
+      "description": "Text-to-video AI tools are creating stunning animations from simple prompts.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "hashtags": ["#AIVideo", "#Animation", "#Trending"]
+    },
+    {
+      "title": "ChatGPT Plugins",
+      "description": "New plugin ecosystem extends ChatGPT's capabilities in revolutionary ways.",
+      "image": "https://images.unsplash.com/photo-1682686581427-7c80ab60e3f3?ixlib=rb4.0.3&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80",
+      "hashtags": ["#ChatGPT", "#Plugins", "#AI"]
+    }
+  ]
+}
